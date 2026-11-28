@@ -1,14 +1,24 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import Nav from './components/Nav.tsx'
 import Footer from './components/Footer.tsx'
 import App from './App.tsx'
 import './index.css'
 
-createRoot(document.getElementById('root')!).render(
+const container = document.getElementById('root')!
+
+const page = (
   <StrictMode>
     <Nav/>
     <App />
     <Footer/>
-  </StrictMode>,
+  </StrictMode>
 )
+
+// Si la pagina ya viene con el HTML generado en el build, solo se "activa".
+// Si no (modo desarrollo), se dibuja desde cero.
+if (container.hasChildNodes()) {
+  hydrateRoot(container, page)
+} else {
+  createRoot(container).render(page)
+}
