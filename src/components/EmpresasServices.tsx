@@ -20,8 +20,8 @@ const servicios = [
     {
         num: '03',
         titulo: 'Ahorro de Costos Operativos',
-        desc: 'Las cuentas comitentes están exentas del impuesto a los débitos y créditos. Además, operá eCheqs con mayor flexibilidad que en el circuito bancario tradicional, con trazabilidad completa garantizada.',
-        beneficio: 'Reducción de costos por impuesto al cheque en operaciones vía mercado de capitales.',
+        desc: 'Operar a través de una cuenta comitente puede reducir la carga del impuesto a los débitos y créditos, según el caso de cada empresa. Además, los eCheqs se operan con mayor flexibilidad que en el circuito bancario tradicional y con trazabilidad completa.',
+        beneficio: 'Posible reducción de costos por impuesto al cheque; conviene validarlo con tu contador.',
     },
     {
         num: '04',

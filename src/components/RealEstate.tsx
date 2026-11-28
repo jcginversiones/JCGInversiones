@@ -66,7 +66,7 @@ const RealEstate: React.FC = () => {
                 <p className='reCTAText'>¿Querés saber más sobre nuestros servicios inmobiliarios?</p>
                 <div className='reCTABtns'>
                     <a href='https://cal.com/jcgstrategic/jcginversiones' target='_blank' rel='noopener noreferrer' className='reBtnGold'>
-                        📅 Agendar reunión
+                        Agendar reunión
                     </a>
                     <a href='https://wa.me/541169787999?text=Hola%20JCG%20Inversiones,%20me%20interesa%20el%20servicio%20de%20Real%20Estate' target='_blank' rel='noopener noreferrer' className='reBtnWpp'>
                         WhatsApp
