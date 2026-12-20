@@ -14,7 +14,7 @@ JCG Inversiones is a regulated Argentine financial advisory service (CNV License
 ## Services
 
 ### For Individual Investors (Personas Físicas)
-1. **Free Advisory**: Personalized financial advisory at no cost, including portfolio building and support opening accounts with regulated brokers (Balanz, IOL).
+1. **Free Advisory**: Personalized financial advisory at no cost, including portfolio building, support opening accounts with regulated brokers (Balanz, IOL), and live broadcasts with asset analysis.
 2. **JCG Dashboard** (USD 10/month or USD 100/year): Professional market analysis dashboard including 1 monthly portfolio review session, exclusive alerts, and priority WhatsApp support.
 3. **Real Estate Advisory**: Professional guidance for buying, selling, and investing in properties in Argentina. Advisory by Carolina Galante, Licensed Real Estate Advisor.
 

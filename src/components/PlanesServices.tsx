@@ -24,6 +24,7 @@ const PlanesServices: React.FC<PlanesServicesProps> = ({ id }) => {
                         <ul className='planList'>
                             <li><i className='planDot' aria-hidden='true'></i>Asesoramiento personalizado</li>
                             <li><i className='planDot' aria-hidden='true'></i>Armado de cartera de inversión</li>
+                            <li><i className='planDot' aria-hidden='true'></i>Directos con análisis de activos</li>
                             <li><i className='planDot' aria-hidden='true'></i>Apertura de cuenta en Balanz o IOL</li>
                             <li><i className='planDot' aria-hidden='true'></i>Acompañamiento en tus inversiones</li>
                         </ul>
