@@ -32,7 +32,6 @@ JCG Inversiones is a regulated Argentine financial advisory service (CNV License
 - WhatsApp JCG Real Estate: +54 9 11 5484-4105
 - Email: juancg00ginversiones@gmail.com
 - Dashboard: https://juancg00ginversiones.github.io/JCGdashboard/
-- Parent company: https://jcgstrategic.com
 
 ## Regulatory Information
 - CNV License: Agente Productor N°2145

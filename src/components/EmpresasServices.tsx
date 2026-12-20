@@ -77,14 +77,6 @@ const EmpresasServices: React.FC<EmpresasServicesProps> = ({ id }) => {
                         >
                             Hablar con un asesor
                         </a>
-                        <a
-                            href='https://jcgstrategic.com'
-                            target='_blank'
-                            rel='noopener noreferrer'
-                            className='btn btnLine'
-                        >
-                            Conocer JCG Strategic
-                        </a>
                     </div>
                 </div>
             </div>

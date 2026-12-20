@@ -26,7 +26,6 @@ const Nav: React.FC = () => {
                 </ul>
 
                 <div className='navEco'>
-                    <a href='https://jcgstrategic.com' target='_blank' rel='noopener noreferrer' className='navEcoGold'>JCG Strategic</a>
                     <a href='https://juancg00ginversiones.github.io/JCGdashboard/' target='_blank' rel='noopener noreferrer' className='navEcoRed'>Dashboard</a>
                 </div>
 
@@ -45,7 +44,6 @@ const Nav: React.FC = () => {
                         <a href='#contact' onClick={closeMenu}>Contacto</a>
                         <div className='navPanelEco'>
                             <a href='https://juancg00ginversiones.github.io/JCGdashboard/' target='_blank' rel='noopener noreferrer' className='navEcoRed'>Dashboard</a>
-                            <a href='https://jcgstrategic.com' target='_blank' rel='noopener noreferrer' className='navEcoGold'>JCG Strategic</a>
                         </div>
                     </div>
                 </details>

@@ -21,7 +21,6 @@ const Footer: React.FC = () => {
 
                     <nav className='footerCol' aria-label='Ecosistema JCG'>
                         <p className='footerTitle'>Ecosistema JCG</p>
-                        <a href='https://jcgstrategic.com' target='_blank' rel='noopener noreferrer' className='footerGold'>JCG Strategic</a>
                         <a href='https://juancg00ginversiones.github.io/JCGdashboard/' target='_blank' rel='noopener noreferrer'>Dashboard JCG</a>
                     </nav>
                 </div>
