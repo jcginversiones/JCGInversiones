@@ -7,7 +7,11 @@ const Footer: React.FC = () => {
                 <div className='footerCols'>
                     <div className='footerBrand'>
                         <p className='footerName'>JCG Inversiones</p>
-                        <p className='footerText'>Asesoramiento financiero e inmobiliario en Argentina. Agente Productor CNV N°2145.</p>
+                        <p className='footerText'>Asesoramiento financiero e inmobiliario en Argentina.</p>
+                        <div className='footerCnv'>
+                            <img src='/cnv-logo.png' alt='Logo de la Comisión Nacional de Valores' width='88' height='89' loading='lazy' />
+                            <p>Agente Productor registrado ante la Comisión Nacional de Valores bajo el N°&nbsp;2145.</p>
+                        </div>
                     </div>
 
                     <nav className='footerCol' aria-label='Secciones'>

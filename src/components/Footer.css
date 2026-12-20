@@ -13,6 +13,9 @@
 
 .footerName { font-family: var(--fHead); font-size: 2rem; font-weight: 700; text-transform: uppercase; color: #fff; line-height: 1; }
 .footerText { margin-top: .6rem; font-size: 1.05rem; color: rgba(243,244,248,.75); max-width: 36ch; }
+.footerCnv { display: flex; align-items: center; gap: 1.1rem; margin-top: 1.6rem; max-width: 40ch; }
+.footerCnv img { width: 88px; height: auto; flex-shrink: 0; }
+.footerCnv p { font-size: 1rem; line-height: 1.45; color: rgba(243,244,248,.75); }
 
 .footerCol { display: flex; flex-direction: column; gap: .15rem; align-items: flex-start; }
 .footerTitle { font-family: var(--fHead); font-size: 1.4rem; font-weight: 700; text-transform: uppercase; color: #fff; margin-bottom: .5rem; }
