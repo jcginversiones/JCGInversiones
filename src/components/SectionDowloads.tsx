@@ -25,6 +25,7 @@ const SectionDowloads : React.FC = () =>{
                     fileName1='IOL APERTURA'
                     filePath2='/REASIGNACION  IOL.pdf'
                     fileName2='IOL REASIGNACION'
+                    to={waInv('Hola Juan, ya tengo cuenta en IOL y quiero que seas mi asesor')}
                     />                 
                 
                 <CardServices
