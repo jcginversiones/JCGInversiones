@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
                 <p className='footerLegal'>
                     Toda inversión implica riesgo, incluida la pérdida del capital. Los rendimientos pasados no garantizan resultados futuros. La información de este sitio es de carácter informativo y no constituye una recomendación personalizada de inversión.
                 </p>
-                <p className='footerCredits'>Diseñado y desarrollado por @/oidmortvles</p>
+                <p className='footerCredits'>Diseñado y desarrollado por @oidmortvles</p>
             </div>
         </footer>
     );

@@ -64,11 +64,11 @@ const CardServices : React.FC<CardServicesProps> = ({title, img, description,fil
             </header>
             <p>{description}</p>
             <div className='csButtons'>
-                <ButtonAction colorSet={1} text='Abrir Cuenta' fn={handleDownload1}/>
+                <ButtonAction colorSet={1} text='Abrir cuenta' fn={handleDownload1}/>
                 { to? 
-                    (<ButtonAction colorSet={3} text='Ya tengo Cuenta' to={to} />)
+                    (<ButtonAction colorSet={3} text='Ya tengo cuenta' to={to} />)
                     :
-                    (<ButtonAction colorSet={3} text='Ya tengo Cuenta' fn={handleDownload2}/>)
+                    (<ButtonAction colorSet={3} text='Ya tengo cuenta' fn={handleDownload2}/>)
                 }
             </div>
 

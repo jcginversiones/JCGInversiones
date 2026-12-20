@@ -31,7 +31,7 @@ const SectionDowloads : React.FC = () =>{
                 <CardServices
                 title='Balanz'
                 img='/BALANZWEB.png' 
-                description='Mas de 20 años de experiencia de operador como Agente de Liquidación y Compensación en los mercados BYMA, MAE, MAV y Rofex. Las especies que se operan, son custodiadas por Caja de Valores S.A.' 
+                description='Más de 20 años de experiencia de operador como Agente de Liquidación y Compensación en los mercados BYMA, MAE, MAV y Rofex. Las especies que se operan son custodiadas por Caja de Valores S.A.' 
                 filePath1='/instructivo-apertura-balanz.pdf' 
                 fileName1='Instructivo Apertura Cuenta Balanz JCG.pdf'
                 filePath2='/REASIGNACION BALANZ.pdf'

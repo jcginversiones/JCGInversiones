@@ -24,7 +24,7 @@ const Presentation: React.FC<PresentationProps> = ({ id }) => {
                             </p>
                             <div className='personaLinks'>
                                 <a href={waInv()} target='_blank' rel='noopener noreferrer' className='btn btnRed'>Consultá por WhatsApp</a>
-                                <a href='https://www.youtube.com/@JCG00_' target='_blank' rel='noopener noreferrer' className='personaSocial'>YouTube</a>
+                                <a href='https://www.youtube.com/@JCGINVERSIONES' target='_blank' rel='noopener noreferrer' className='personaSocial'>YouTube</a>
                                 <a href='https://x.com/JCG00_' target='_blank' rel='noopener noreferrer' className='personaSocial'>X</a>
                                 <a href='https://www.tiktok.com/@jcg00_' target='_blank' rel='noopener noreferrer' className='personaSocial'>TikTok</a>
                             </div>

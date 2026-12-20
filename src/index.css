@@ -169,3 +169,7 @@ button { font: inherit; cursor: pointer; }
 .btnLineInk:hover { background: var(--ink); color: #fff; }
 .btnInk { background: var(--ink); color: #fff; }
 .btnInk:hover { background: #000; }
+
+/* Zona de toque más grande (44 px) para los links de texto, sin cambiar el diseño */
+.entryLink, .reLink, .personaSocial { position: relative; }
+.entryLink::after, .reLink::after, .personaSocial::after { content: ''; position: absolute; inset: -10px -6px; }
