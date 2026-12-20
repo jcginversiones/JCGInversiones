@@ -3,18 +3,19 @@ import './SectionDowloads.css';
 
 const SectionDowloads : React.FC = () =>{
     return(
-        <section className='sectionDowloads' id='descargas'>
-            <div className='sDPart1'>
-                <h2>Opera con los mejores Brokers de Argentina</h2>
+        <section className='band bandLight blush' id='descargas'>
+          <div className='wrap brokers'>
+            <div className='brokersText'>
+                <h2 className='h2'>Operá con los mejores brokers de Argentina</h2>
                 <p>
-                    Abrí tu cuenta para comprar y vender Bonos, Acciones, Cedears, FCI y más instrumentos de manera totalmente gratuita.
-                    <br/>
-                    Para ello te dejo los instructivos más detallados en PDF a dos de las mejores plataformas para que comencemos a trabajar juntos.                    
+                    Abrí tu cuenta para comprar y vender bonos, acciones, CEDEARs, FCI y más instrumentos, sin costo de apertura.
+                </p>
+                <p>
+                    Te dejo los instructivos en PDF, paso a paso, de dos de las mejores plataformas, para que empecemos a trabajar juntos.
                 </p>
             </div>
-            
-            
-            <div className='sDPart2'>
+
+            <div className='brokersCards'>
                 <CardServices 
                     title='IOL' 
                     img='/IOLWEB.png'
@@ -36,6 +37,7 @@ const SectionDowloads : React.FC = () =>{
                 to='https://wa.me/541126778251?text=Hola%20Juan,%20ya%20tengo%20cuenta%20en%20Balanz%20y%20quiero%20que%20seas%20mi%20asesor'
                 />
             </div>
+          </div>
         </section>
     )
 }

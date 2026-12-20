@@ -1,93 +1,171 @@
 :root {
-  line-height: 1.5;
+  /* Colores de la identidad visual de JCG Inversiones */
+  --red: #a20021;
+  --redHover: #82001a;
+  --redDeep: #7a1010;
+  --blush: rgba(218, 154, 155, .6);
+  --black: #0f0f0f;
+  --graphite: #1b1b1b;
+  --paper: #ffffff;
+  --mist: #f1f1f1;
+  --line: #d9d9d9;
+  --ink: #111111;
+  --inkSoft: #474747;
+  --white: #f6f6f6;
+  /* Identidad de JCG Strategic: dorado, negro y blanco (Real Estate y contacto) */
+  --gold: #c19a4b;
+  --goldHover: #a98339;
+  --goldDeep: #8a6a2e;
+  --goldSoft: #d5b87e;
+  --goldBand: #c9a255;
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: var(--black);
-
-  font-family: "Urbanist", sans-serif, system-ui, Helvetica;
-  font-optical-sizing: auto;
-  font-weight: 300;
-  font-style: normal;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-
-  /* VARS */
-  --color1: #a20021;  
+  /* Se mantienen por compatibilidad con componentes existentes */
+  --color1: #a20021;
   --color2: #20242A;
   --color3: #2B3038;
-
-  --white: #F3F4F8;
-  --black: #0d0d0d;
-
+  --color1Hover: #82001a;
   --color1Transparent: rgb(162, 0, 33, .7);
-  --brackTransparent: rgba(0,0,0,.7);
-  --whiteTransparent: rgba(243,244,248,.7);
+  --whiteTransparent: rgba(246,246,246,.78);
+  --border: 2px;
 
-  --border: .3rem;
-}
+  --navH: 76px;
+  --fHead: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+  --fBody: "Barlow", system-ui, Helvetica, Arial, sans-serif;
 
-
-
-*{
-  margin: 0px;
-  padding: 0px;
-  box-sizing: border-box;
-  color:var(--white);
-  user-select: text;
-  text-decoration: none;
-
-  font-family: "Urbanist", sans-serif, system-ui, Helvetica;
-  font-optical-sizing: auto;
-  font-style: normal;
-  font-synthesis: none;
+  font-family: var(--fBody);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
 
-html,
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--navH) + 8px);
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--fBody);
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.6;
+  min-height: 100dvh;
   overflow-x: hidden;
 }
 
+main { display: block; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+button { font: inherit; cursor: pointer; }
 
-html{
-  scroll-behavior: smooth;
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.bandDark :focus-visible, .bandCarbon :focus-visible, .bandRed :focus-visible,
+.bandGold :focus-visible { outline-color: var(--black); }
+.bandDark :focus-visible, .bandCarbon :focus-visible, .bandRed :focus-visible,
+.nav :focus-visible, .hero :focus-visible, .footer :focus-visible { outline-color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
+/* ---------- Estructura ---------- */
+.band { padding: clamp(4.5rem, 8vw, 7.5rem) 1.5rem; position: relative; }
+.wrap { max-width: 1200px; margin: 0 auto; position: relative; }
+.bandDark   { background: var(--black); color: var(--white); }
+.bandCarbon { background: var(--graphite); color: var(--white); }
+.bandLight  { background: var(--mist); color: var(--ink); }
+.bandWhite  { background: var(--paper); color: var(--ink); }
+.bandRed    { background: var(--redDeep); color: #fff; }
+.bandGold   { background: var(--goldBand); color: var(--black); }
 
-@keyframes mostrar{
-  0%{opacity: 0%;}
-  100%{opacity: 100%;}
+/* Zonas de JCG Strategic: la misma estructura, con la paleta dorada */
+.themeGold { --red: var(--gold); --redHover: var(--goldHover); --redDeep: var(--goldDeep); --blush: rgba(213,184,126,.55); }
+.themeGold .btnRed { color: var(--black); }
+.themeGold .btnRed:hover { background: var(--goldSoft); }
+
+/* Motivos de la identidad: líneas diagonales, puntos y mancha rosada */
+.diag::before {
+  content: "";
+  position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(115deg, rgba(255,255,255,.07) 0 1px, transparent 1px 26px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 15%, #000 100%);
+          mask-image: linear-gradient(90deg, transparent 15%, #000 100%);
 }
-
-
-body{
-  position: relative;
-  max-width: 1440px;
-  min-height: 100dvh;
-  margin: 0rem auto;
-  background-color: var(--black);
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  animation: mostrar .8s ease-in-out;  
+.dots::after {
+  content: "";
+  position: absolute; top: 0; right: 0; width: 46%; height: 62%; pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,.55) 1.4px, transparent 1.8px);
+  background-size: 16px 16px;
+  -webkit-mask-image: radial-gradient(ellipse at 100% 0%, #000 0%, transparent 70%);
+          mask-image: radial-gradient(ellipse at 100% 0%, #000 0%, transparent 70%);
 }
-
-
-main{
-  display: flex;
-  flex-direction: column;
-  gap: 4rem;
+.blush::after {
+  content: "";
+  position: absolute; right: 0; bottom: 0; width: 55%; height: 70%; pointer-events: none;
+  background: radial-gradient(ellipse at 100% 100%, var(--blush), transparent 52%);
+  z-index: 0;
 }
+.blush > .wrap, .bandDark > .wrap { z-index: 2; }
 
-
-@media only screen and (max-width: 850px){
+/* Títulos con la regla vertical roja de las láminas */
+.h2 {
+  font-family: var(--fHead);
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  max-width: 17ch;
+  padding-left: 1.2rem;
+  border-left: 6px solid var(--red);
 }
+.bandRed .h2, .bandDark .h2, .bandCarbon .h2 { border-left-color: #fff; }
+.bandDark .h2, .bandCarbon .h2 { border-left-color: var(--red); }
 
+.lead {
+  font-size: clamp(1.2rem, 1.6vw, 1.38rem);
+  line-height: 1.6;
+  max-width: 56ch;
+  margin-top: 1.6rem;
+}
+.lead::after { content: ""; display: block; width: 64px; height: 4px; background: var(--red); margin-top: 1.4rem; }
+.bandRed .lead::after { background: #fff; }
+.bandDark .lead, .bandCarbon .lead { color: var(--whiteTransparent); }
+.bandLight .lead, .bandWhite .lead { color: var(--inkSoft); }
+.bandRed .lead { color: rgba(255,255,255,.9); }
+.bandGold .h2 { border-left-color: var(--black); }
+.bandGold .lead { color: var(--black); }
+.bandGold .lead::after { background: var(--black); }
 
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 54px; padding: .8rem 1.7rem;
+  border-radius: 2px;
+  font-family: var(--fBody);
+  font-size: 1.1rem; font-weight: 700; line-height: 1.2;
+  border: 2px solid transparent;
+  transition: background-color .2s, color .2s, border-color .2s;
+  text-align: center;
+}
+.btnRed   { background: var(--red); color: #fff; }
+.btnRed:hover { background: var(--redHover); }
+.btnWhite { background: #fff; color: var(--black); }
+.btnWhite:hover { background: var(--mist); }
+.btnLine  { border-color: rgba(255,255,255,.7); color: #fff; background: transparent; }
+.btnLine:hover { background: rgba(255,255,255,.16); border-color: #fff; }
+.btnLineInk { border-color: var(--ink); color: var(--ink); background: transparent; }
+.btnLineInk:hover { background: var(--ink); color: #fff; }
+.btnInk { background: var(--ink); color: #fff; }
+.btnInk:hover { background: #000; }

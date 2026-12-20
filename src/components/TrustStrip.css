@@ -1,0 +1,21 @@
+.trust { padding: 0 1.5rem; background: var(--paper); color: var(--ink); }
+
+.trustIn {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3.2rem 0 4rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.trustIn li {
+    padding-left: 1.2rem;
+    border-left: 4px solid var(--red);
+    display: flex; flex-direction: column; gap: .15rem;
+}
+.trustIn strong { font-family: var(--fHead); font-size: 1.7rem; font-weight: 700; line-height: 1.1; text-transform: uppercase; color: var(--ink); }
+.trustIn span { font-size: 1.1rem; color: var(--inkSoft); }
+
+@media (max-width: 860px) {
+    .trustIn { grid-template-columns: 1fr; padding: 2.4rem 0 3rem; gap: 1.6rem; }
+}

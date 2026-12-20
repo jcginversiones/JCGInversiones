@@ -1,230 +1,57 @@
-.empresasServices {
-    width: 100%;
-    padding: 80px 56px;
-    background: #141414;
-    border-top: 1px solid rgba(212,160,23,0.1);
-}
-
-.empresasHeader {
-    margin-bottom: 56px;
-    max-width: 720px;
-}
-
-.empresasEyebrow {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: #D4A017;
-    margin-bottom: 20px;
-}
-
-.empresasEyebrowLine {
-    display: block;
-    width: 32px;
-    height: 1px;
-    background: #D4A017;
-    flex-shrink: 0;
-}
-
-.empresasTitulo {
-    font-size: clamp(32px, 3.5vw, 48px);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-    color: #F3F4F8;
-    margin-bottom: 16px;
-}
-
-.empresasSubtitulo {
-    font-size: 19px;
-    color: rgba(243,244,248,0.55);
-    line-height: 1.7;
-}
-
-.empresasGrid {
+.empresasList {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
-    margin-bottom: 2px;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 4.5rem;
+    margin-top: 3.6rem;
 }
 
-.empresaCard {
-    background: #1c1c1c;
-    border: 1px solid #2a2a2a;
-    padding: 36px 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+.empresaItem {
+    padding: 2.1rem 0 2.3rem;
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.empresaTitulo {
+    font-family: var(--fHead);
+    font-size: 2.1rem;
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.empresaDesc { margin-top: 1rem; font-size: 1.15rem; line-height: 1.6; color: rgba(255,255,255,.84); }
+
+.empresaBeneficio {
+    margin-top: 1.2rem;
+    padding-left: 1rem;
+    border-left: 4px solid var(--red);
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #f4c9ca;
+}
+
+.empresasCta {
+    margin-top: 3rem;
+    padding: 2.6rem 2.8rem;
+    background: var(--redDeep);
     position: relative;
     overflow: hidden;
-    transition: .25s ease-out;
-}
-
-.empresaCard::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 2px;
-    height: 0;
-    background: #D4A017;
-    transition: height .3s ease-out;
-}
-
-.empresaCard:hover::after { height: 100%; }
-.empresaCard:hover {
-    border-color: rgba(212,160,23,0.22);
-    transform: translateY(-3px);
-}
-
-.empresaCardTop {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.empresaNum {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    color: rgba(212,160,23,0.35);
-}
-
-.empresaCardTitulo {
-    font-size: 21px;
-    font-weight: 700;
-    color: #F3F4F8;
-    line-height: 1.25;
-    letter-spacing: -0.01em;
-}
-
-.empresaCardDesc {
-    font-size: 16px;
-    color: rgba(243,244,248,0.55);
-    line-height: 1.7;
-    flex: 1;
-}
-
-.empresaCardBeneficio {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    padding: 14px 16px;
-    background: rgba(212,160,23,0.07);
-    border: 1px solid rgba(212,160,23,0.18);
-    border-radius: 2px;
-}
-
-.empresaBeneficioDot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #D4A017;
-    flex-shrink: 0;
-    margin-top: 6px;
-}
-
-.empresaCardBeneficio p {
-    font-size: 15px;
-    color: rgba(212,160,23,0.85);
-    line-height: 1.55;
-    font-weight: 500;
-}
-
-.empresaCardBtn {
-    display: block;
-    padding: 13px 16px;
-    border-radius: 2px;
-    font-size: 13px;
-    font-weight: 700;
-    text-align: center;
-    text-decoration: none;
-    color: rgba(243,244,248,0.55);
-    border: 1px solid rgba(243,244,248,0.15);
-    background: transparent;
-    transition: .2s ease-out;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-}
-
-.empresaCardBtn:hover {
-    color: #F3F4F8;
-    border-color: rgba(212,160,23,0.4);
-    background: rgba(212,160,23,0.06);
-}
-
-.empresasFooter {
-    background: #1a1a1a;
-    border: 1px solid #2a2a2a;
-    padding: 36px 40px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 28px;
-    flex-wrap: wrap;
+    gap: 2rem;
 }
-
-.empresasFooterTexto {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    max-width: 540px;
+.empresasCta::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: repeating-linear-gradient(115deg, rgba(255,255,255,.08) 0 1px, transparent 1px 26px);
 }
+.empresasCta > * { position: relative; }
+.empresasCtaTitulo { font-family: var(--fHead); font-size: 2.4rem; font-weight: 700; line-height: 1.05; text-transform: uppercase; color: #fff; }
+.empresasCtaDesc { margin-top: .6rem; font-size: 1.15rem; max-width: 52ch; color: rgba(255,255,255,.92); }
+.empresasCtaBtns { display: flex; gap: .8rem; flex-wrap: wrap; flex-shrink: 0; }
 
-.empresasFooterTitulo {
-    font-size: 20px;
-    font-weight: 700;
-    color: #F3F4F8;
-    letter-spacing: -0.01em;
-}
-
-.empresasFooterDesc {
-    font-size: 16px;
-    color: rgba(243,244,248,0.45);
-    line-height: 1.6;
-}
-
-.empresasFooterBtns {
-    display: flex;
-    gap: 10px;
-    flex-shrink: 0;
-    flex-wrap: wrap;
-}
-
-.empresasFooterBtnWpp {
-    padding: 13px 26px;
-    background: rgba(162,0,33,0.12);
-    color: #F3F4F8;
-    font-size: 15px;
-    font-weight: 700;
-    text-decoration: none;
-    border: 1px solid rgba(162,0,33,0.4);
-    border-radius: 2px;
-    transition: .2s;
-}
-.empresasFooterBtnWpp:hover { background: #a20021; }
-
-.empresasFooterBtnStrategic {
-    padding: 13px 26px;
-    background: rgba(212,160,23,0.08);
-    color: #D4A017;
-    font-size: 15px;
-    font-weight: 700;
-    text-decoration: none;
-    border: 1px solid rgba(212,160,23,0.35);
-    border-radius: 2px;
-    transition: .2s;
-}
-.empresasFooterBtnStrategic:hover { background: #D4A017; color: #0d0d0d; }
-
-@media only screen and (max-width: 900px) {
-    .empresasServices { padding: 60px 24px; }
-    .empresasGrid { grid-template-columns: 1fr; }
-    .empresasTitulo { font-size: 30px; }
-    .empresasSubtitulo { font-size: 17px; }
-    .empresasFooter { flex-direction: column; align-items: flex-start; padding: 28px 24px; }
+@media (max-width: 960px) {
+    .empresasList { grid-template-columns: 1fr; }
+    .empresasCta { flex-direction: column; align-items: flex-start; padding: 2.2rem 1.6rem; }
 }

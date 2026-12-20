@@ -1,64 +1,41 @@
-.footerSection{
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.8rem;
-    padding: 2rem 0rem 1.5rem 0rem;
-    border-top: 1px solid rgba(162, 0, 33, 0.15);
+.footer {
+    background: #080808;
+    padding: 4rem 1.5rem 2.5rem;
+    border-top: 1px solid rgba(243,244,248,.1);
+}
+.footerIn { max-width: 1200px; margin: 0 auto; }
+
+.footerCols {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 3rem;
 }
 
-.footerEcosystem {
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-    flex-wrap: wrap;
-    justify-content: center;
+.footerName { font-family: var(--fHead); font-size: 2rem; font-weight: 700; text-transform: uppercase; color: #fff; line-height: 1; }
+.footerText { margin-top: .6rem; font-size: 1.05rem; color: rgba(243,244,248,.75); max-width: 36ch; }
+
+.footerCol { display: flex; flex-direction: column; gap: .15rem; align-items: flex-start; }
+.footerTitle { font-family: var(--fHead); font-size: 1.4rem; font-weight: 700; text-transform: uppercase; color: #fff; margin-bottom: .5rem; }
+.footerCol a {
+    font-size: 1.08rem;
+    color: rgba(243,244,248,.8);
+    padding: .3rem 0;
+    transition: color .2s;
 }
+.footerCol a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.footerCol .footerGold { color: var(--gold); }
 
-.footerEcoLink {
-    font-size: 0.72rem;
-    font-weight: 600;
-    color: var(--whiteTransparent);
-    text-decoration: none;
-    letter-spacing: 0.05rem;
-    transition: .3s ease-out;
-    text-transform: uppercase;
+.footerLegal {
+    margin-top: 3rem;
+    padding-top: 1.8rem;
+    border-top: 1px solid rgba(243,244,248,.12);
+    font-size: .98rem;
+    line-height: 1.6;
+    color: rgba(243,244,248,.62);
+    max-width: 90ch;
 }
+.footerCredits { margin-top: 1rem; font-size: .95rem; color: rgba(243,244,248,.5); }
 
-.footerEcoLink:hover {
-    color: var(--white);
-}
-
-.footerEcoStrategic {
-    color: rgba(212, 160, 23, 0.7);
-}
-
-.footerEcoStrategic:hover {
-    color: #D4A017;
-}
-
-.footerDivider {
-    color: rgba(243,244,248,0.2);
-    font-size: 0.8rem;
-}
-
-.footerCredits{
-    color: rgba(243,244,248,0.3);
-    font-weight: 600;
-    font-size: xx-small;
-    padding: 0rem 5rem;
-    border-inline: 2px solid rgba(243,244,248,0.15);
-}
-
-@media only screen and (max-width: 850px){
-    .footerCredits{
-        padding: 0rem 1rem;
-    }
-
-    .footerEcosystem {
-        gap: 0.5rem;
-        padding: 0 1rem;
-    }
+@media (max-width: 860px) {
+    .footerCols { grid-template-columns: 1fr; gap: 2rem; }
 }

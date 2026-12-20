@@ -1,147 +1,25 @@
-.contact {
-    width: 100%;
-    padding: 72px 48px;
-    background: #0d0d0d;
-    border-top: 1px solid rgba(255,255,255,0.05);
-}
+.contactIn { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: start; position: relative; z-index: 2; }
+.contactBtns { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.4rem; }
+.contactPlace { margin-top: 1.6rem; font-size: 1.1rem; font-weight: 600; color: var(--black); }
 
-.contactInner {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 72px;
-    align-items: start;
-    max-width: 960px;
+.contactSide { padding: 2rem 2rem 1.5rem; background: rgba(15,15,15,.92); border-top: 5px solid #fff; }
+.contactRed:hover { color: var(--goldSoft); }
+.contactSideTitle { font-family: var(--fHead); font-size: 1.9rem; font-weight: 700; text-transform: uppercase; color: #fff; }
+.contactRedes { margin-top: .8rem; display: grid; }
+.contactRed {
+    display: flex; align-items: center; gap: .9rem; min-height: 58px;
+    border-top: 1px solid rgba(255,255,255,.16);
+    font-size: 1.2rem; font-weight: 700; color: rgba(255,255,255,.92);
+    transition: color .2s;
 }
+.contactRed:first-child { border-top: none; }
+.contactRed svg { flex-shrink: 0; }
 
-.contactEyebrow {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: #a20021;
-    margin-bottom: 16px;
-}
+@media (max-width: 960px) { .contactIn { grid-template-columns: 1fr; gap: 2.5rem; } }
 
-.contactEyebrowLine {
-    display: block;
-    width: 28px;
-    height: 1px;
-    background: #a20021;
-    flex-shrink: 0;
-}
-
-.contactTitulo {
-    font-size: clamp(26px, 2.8vw, 38px);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-    color: #F3F4F8;
-    margin-bottom: 16px;
-}
-
-.contactDesc {
-    font-size: 16px;
-    color: rgba(243,244,248,0.5);
-    line-height: 1.7;
-    margin-bottom: 32px;
-    max-width: 400px;
-}
-
-.contactBtns {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.contactBtnAgendar {
-    padding: 13px 26px;
-    background: linear-gradient(135deg, #e8b320, #D4A017);
-    color: #0d0d0d;
-    font-size: 14px;
-    font-weight: 800;
-    text-decoration: none;
-    border-radius: 2px;
-    transition: .2s ease-out;
-}
-.contactBtnAgendar:hover {
-    background: linear-gradient(135deg, #f0c030, #e8b320);
-    transform: translateY(-1px);
-}
-
-.contactBtnWpp {
-    padding: 12px 22px;
-    background: rgba(162,0,33,0.12);
-    color: #F3F4F8;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    border: 1px solid rgba(162,0,33,0.4);
-    border-radius: 2px;
-    transition: .2s;
-}
-.contactBtnWpp:hover { background: #a20021; }
-
-.contactBtnMail {
-    padding: 12px 22px;
-    color: rgba(243,244,248,0.5);
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-    border: 1px solid rgba(243,244,248,0.15);
-    border-radius: 2px;
-    transition: .2s;
-}
-.contactBtnMail:hover { color: #F3F4F8; border-color: rgba(243,244,248,0.4); }
-
-.contactRedes {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding-top: 8px;
-}
-
-.contactRedesLabel {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: rgba(243,244,248,0.28);
-}
-
-.contactRedesItems {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.contactRedItem {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 14px 18px;
-    text-decoration: none;
-    color: rgba(243,244,248,0.5);
-    border: 1px solid transparent;
-    border-radius: 2px;
-    transition: .2s ease-out;
-}
-
-.contactRedItem:hover {
-    color: #F3F4F8;
-    background: rgba(243,244,248,0.04);
-    border-color: rgba(243,244,248,0.1);
-}
-
-.contactRedItem span {
-    font-size: 15px;
-    font-weight: 500;
-    letter-spacing: 0.02em;
-}
-
-@media only screen and (max-width: 850px) {
-    .contact { padding: 56px 24px; }
-    .contactInner { grid-template-columns: 1fr; gap: 48px; }
+.diagInk::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(115deg, rgba(0,0,0,.09) 0 1px, transparent 1px 26px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 15%, #000 100%);
+          mask-image: linear-gradient(90deg, transparent 15%, #000 100%);
 }
