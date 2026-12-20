@@ -17,6 +17,7 @@ JCG Inversiones is a regulated Argentine financial advisory service (CNV License
 1. **Free Advisory**: Personalized financial advisory at no cost, including portfolio building, support opening accounts with regulated brokers (Balanz, IOL), and live broadcasts with asset analysis.
 2. **JCG Dashboard** (USD 10/month or USD 100/year): Professional market analysis dashboard including 1 monthly portfolio review session, exclusive alerts, and priority WhatsApp support.
 3. **Real Estate Advisory**: Professional guidance for buying, selling, and investing in properties in Argentina. Advisory by Carolina Galante, Licensed Real Estate Advisor.
+   Free real estate calculators on the home page (https://www.jcginversiones.com/#herramientas): estimate the total cash needed to buy, the net amount left after selling, and the net yield of a rental in Buenos Aires City. Estimates only, percentages adjustable.
 
 ### For Businesses (Personas Jurídicas)
 1. **FAL (Fondo de Asistencia Laboral)**: Help selecting and managing the CNV-authorized administrator for the mandatory labor assistance fund. No net cost — offset by reduction in employer contributions.
