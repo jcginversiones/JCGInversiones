@@ -32,7 +32,7 @@ const Presentation: React.FC<PresentationProps> = ({ id }) => {
                     </article>
 
                     <article className='persona themeGold'>
-                        <img className='personaImg' src='/profile1.png' alt='Carolina Galante' loading='lazy' />
+                        <img className='personaImg' src='/carolina-galante.jpg' alt='Carolina Galante' loading='lazy' />
                         <div className='personaBody'>
                             <p className='personaArea'>Real Estate</p>
                             <h3 className='personaName'>Carolina Galante</h3>
