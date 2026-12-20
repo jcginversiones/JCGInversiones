@@ -25,7 +25,7 @@ const Header: React.FC<HeaderProps> = ({ id }) => {
                 <div className='wrap entriesGrid'>
 
                     <article className='entry'>
-                        <img className='entryImg' src='/hero-market.png' alt='' />
+                        <img className='entryImg entryImgMarket' src='/hero-market.png' alt='' />
                         <div className='entryShade'></div>
                         <div className='entryBody'>
                             <h2 className='entryName'>Personas físicas</h2>
